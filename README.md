@@ -1,46 +1,56 @@
 # Atomberg Share of Voice Analyzer
 
-AI agent that analyzes brand perception across YouTube search results for "smart fan".
+An AI-powered marketing intelligence tool that analyzes brand perception and market share across YouTube search results.
 
-## Features
+## 📊 Overview
 
-- YouTube Data API integration
-- Brand mention detection
-- Sentiment analysis using TextBlob
-- Share of Voice metrics calculation
-- Automated recommendation generation
-- Data visualization with Matplotlib/Seaborn
+This tool automates the analysis of Atomberg's Share of Voice (SoV) by:
+- Searching YouTube for relevant keywords ("smart fan")
+- Analyzing top 50 videos and their comments
+- Calculating multi-dimensional SoV metrics
+- Generating actionable marketing recommendations
 
-## Installation
+## 🚀 Features
 
-1. Clone this repository
-2. Create virtual environment: `python -m venv venv`
-3. Activate environment: `venv\Scripts\activate` (Windows) or `source venv/bin/activate` (Mac/Linux)
-4. Install dependencies: `pip install -r requirements.txt`
+- **YouTube Data API Integration** - Automated data collection
+- **Brand Mention Detection** - Identifies Atomberg vs competitors
+- **Sentiment Analysis** - Classifies positive/neutral/negative sentiment
+- **Composite SoV Scoring** - (Mentions 40% + Engagement 35% + Sentiment 25%)
+- **Automated Recommendations** - Data-driven marketing insights
+- **Data Visualization** - Professional charts and graphs
 
-## Usage
+## 📈 Sample Results
 
-1. Get YouTube API key from Google Cloud Console
-2. Add API key to `.env` file: `YOUTUBE_API_KEY=your_key_here`
-3. Run data collection: `python sov_analysis.py`
-4. Run analysis: `python analysis.py`
+Based on analysis of 50 videos and 1,484 comments for "smart fan":
+- **Atomberg Mentions SoV:** 60.0%
+- **Engagement SoV:** 44.0%
+- **Positive Sentiment:** 29.2%
+- **Composite SoV Score:** 46.7%
 
-## Sample Results
+![Brand Mentions Chart](brand_comparison_chart.png)
 
-Based on analysis of 50 videos and 1,484 comments:
-- Atomberg Mentions SoV: 60.0%
-- Engagement SoV: 44.0%
-- Positive Sentiment: 29.2%
-- Composite Score: 46.7%
+## 🛠️ Installation & Usage
 
-## File Structure
+### Prerequisites
+- Python 3.8+
+- YouTube Data API v3 key
 
-- `sov_analysis.py` - Data collection from YouTube API
-- `analysis.py` - Analysis and recommendation engine
-- `video_results.csv` - Sample video data
-- `comments.csv` - Sample comment data
-- `requirements.txt` - Project dependencies
+### Quick Start
+```bash
+# 1. Clone repository
+git clone https://github.com/your-username/atomberg-sov-analysis.git
 
-## Note
+# 2. Setup environment
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+# OR
+venv\Scripts\activate     # Windows
 
-Add your own YouTube API key in `.env` file for full functionality. Sample data included for demonstration.
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Add YouTube API key
+echo "YOUTUBE_API_KEY=your_key_here" > .env
+
+# 5. Run analysis (uses included sample data)
+python analysis.py
