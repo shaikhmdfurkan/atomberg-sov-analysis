@@ -1,0 +1,13 @@
+# Python
+venv/
+.env
+__pycache__/
+*.pyc
+
+# API keys
+*.env
+*_key.txt
+
+# Data files (optional - you can include sample data)
+# *.csv
+# *.json
